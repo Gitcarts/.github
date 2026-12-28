@@ -6,6 +6,10 @@
 
 <p align="center">Growth services for developers and their public projects.<br><a href="https://gitcarts.com">gitcarts.com</a></p>
 
+## About GitCarts
+
+GitCarts is an online shop for developers who want to grow their public projects and profiles. Everything happens on [gitcarts.com](https://gitcarts.com): you order there, pay with crypto and follow the delivery from start to finish. If something goes wrong, you can write to our support team.
+
 ## How it works
 
 1. **Choose a service.** Pick the amount and the speed. All prices are on the [pricing page](https://gitcarts.com/pricing).
