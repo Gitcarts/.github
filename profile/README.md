@@ -4,18 +4,19 @@
 
 <h1 align="center">GitCarts</h1>
 
-<p align="center">The online shop at <a href="https://gitcarts.com">gitcarts.com</a>. Services, prices and rules are on the site.</p>
+<p align="center">Growth services for developers and their public projects.<br><a href="https://gitcarts.com">gitcarts.com</a></p>
 
-## Logging in with GitHub
+## How it works
 
-This organization owns the app that lets you log in to gitcarts.com with your GitHub account.
+1. **Choose a service.** Pick the amount and the speed. All prices are on the [pricing page](https://gitcarts.com/pricing).
+2. **Paste a link.** A public repository or profile link is all an order needs.
+3. **Pay with crypto.** Pay for each order, or top up your GitCarts balance and pay from it.
+4. **Track your order.** Your order page shows each stage until it's done.
 
-| The app can | The app can't |
-| --- | --- |
-| See your public profile | See your private repositories |
-| Read your email addresses | Change anything in your account |
+## Good to know
 
-We never ask for your GitHub password, and we don't save the access token GitHub gives us. You can remove the app at any time in your [GitHub settings](https://github.com/settings/applications).
+- **No password needed.** We never ask for your GitHub password, token or SSH key. Anyone who does is not GitCarts.
+- **30-day refill.** Anything that drops within 30 days of delivery is replaced for free.
 
 ## Help
 
